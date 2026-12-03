@@ -1,33 +1,6 @@
-.dice-roll {
-
-  .dice-formula {
-    display: none;
-  }
-
-  .dice-result {
-    position: relative;
-    overflow: hidden;
-
-    .dice-tooltip {
-      display: none !important;
-    }
-
-    &:has(.expanded) {
-
-      .dice-tooltip {
-        display: flex !important;
-        flex-wrap: wrap;
-        height: fit-content !important;
-        flex-direction: column;
-      }
-
-      .dice-total {
-        display: none !important;
-      }
-
-      .dice-formula {
-        display: block,
-      }
-    }
-  }
+/* Core v14 toggles expanded on the roll container. */
+.dice-roll:not(.expanded) > .dice-result > .dice-formula,
+.dice-roll:not(.expanded) > .dice-result > .dice-tooltip,
+.dice-roll.expanded > .dice-result > .dice-total {
+  display: none;
 }
